@@ -29,3 +29,14 @@ If PowerShell blocks activation, run the app without activating the environment:
 The app opens in your browser. If the CSV is not beside `streamlit_app.py`, upload it using the file picker.
 
 The notebook's code, labels, and messages are already in English. The app and this guide are also in English. Estimates are for educational use only and are not medical advice.
+
+
+
+
+## Author
+
+Abhinav Guleria and abhinavguleria08-code
+
+## Live Demo
+
+You can access my demo from here - https://diabetes-risk-prediction-39feeqzgbtzfrdarnnkcle.streamlit.app/
